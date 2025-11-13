@@ -1,0 +1,101 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+}
+.container {
+  max-width: 800px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+h1,
+h2 {
+  color: #0056b3;
+}
+a {
+  color: #0056b3;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+.btn {
+  display: inline-block;
+  background: #0056b3;
+  color: #fff;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 2px; /* Memberi jarak antar tombol */
+  margin-bottom: 2px;
+}
+.btn-danger {
+  background: #dc3545;
+}
+.btn-success {
+  background: #28a745;
+}
+.btn:hover {
+  opacity: 0.9;
+}
+.pesan {
+  background: #e9ecef;
+  border-left: 5px solid #0056b3;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+}
+.pesan p {
+  margin: 0 0 10px 0;
+}
+.pesan .meta {
+  font-size: 0.9em;
+  color: #666;
+}
+form input[type="text"],
+form input[type="email"],
+form input[type="password"],
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box; /* Important */
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+th,
+td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+th {
+  background-color: #0056b3;
+  color: white;
+}
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+.navbar {
+  margin-bottom: 20px;
+  background: #333;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+.navbar a {
+  color: #fff;
+  margin: 0 10px;
+}
