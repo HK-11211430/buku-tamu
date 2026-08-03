@@ -1,4 +1,7 @@
 <?php
+// File: admin/logout.php
+// Deskripsi: Meng-handle proses logout admin. Menghapus session dan mengarahkan kembali ke login.
+
 session_start();
 
 // Hapus semua variabel session
